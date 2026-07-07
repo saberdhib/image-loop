@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Next
+node_modules/
+.next/
+out/
+npm-debug.log*
+
+# Env & secrets
+.env
+.env.local
+*.local
+
+# Media / data (never commit uploaded videos or generated artifacts)
+data/
+media/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.jpg
+!frontend/**/*.svg
+
+# OS
+.DS_Store
